@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — AI Orchestra</title>
+  <meta name="description" content="AI Orchestra -BYOK- のサポートとよくある質問。 / Support and FAQ for AI Orchestra -BYOK-.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="./"><img src="icon.png" alt="">AI Orchestra -BYOK-</a>
+      <nav>
+        <a href="./">ホーム / Home</a>
+        <a href="privacy.html">プライバシー / Privacy</a>
+        <a href="support.html" aria-current="page">サポート / Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>サポート・よくある質問<br><span class="meta">Support &amp; FAQ</span></h1>
+
+    <div class="lang-switch" style="justify-content:flex-start">
+      <a href="#ja">日本語</a>
+      <a href="#en">English</a>
+    </div>
+
+    <!-- ===================== 日本語 ===================== -->
+    <section class="lang" id="ja" lang="ja">
+      <h2>日本語</h2>
+
+      <div class="callout">
+        <p><strong>お問い合わせ：</strong>不具合のご報告・ご要望は <a href="https://github.com/stvisualrevolution-sys/ai-orchestra/issues">GitHub Issues</a> へお寄せください。公開の場のため、APIキーや個人情報、会話の内容は書き込まないでください。</p>
+      </div>
+
+      <h2>はじめかた</h2>
+
+      <details open>
+        <summary>APIキーなしですぐ試したい（オフラインAI）</summary>
+        <ol>
+          <li>右上の「…」→「設定」→「オンデバイスモデル」を開きます。</li>
+          <li>「Qwen 3 1.7B」（約1.1 GB）または「Gemma 4 E2B」の「ダウンロード」をタップします。Wi-Fi 接続をおすすめします。</li>
+          <li>完了したら「チャットで使う」をタップ。アカウント登録もAPIキーも不要で、すぐ会話できます。機内モードでも動きます。</li>
+        </ol>
+      </details>
+
+      <details>
+        <summary>APIキーを追加する（ChatGPT・Claude・Gemini・DeepSeek・Kimi）</summary>
+        <ol>
+          <li>各社のサイトでAPIキーを作成します（設定画面の「キーを取得」から開けます）。</li>
+          <li>「設定」→「クラウドAPIキー（BYOK）」で、使いたい会社のカードにキーを貼り付けて「保存」。</li>
+          <li>「テスト」で接続を確認できます。「APIからモデル一覧を取得」で、あなたのアカウントで使える最新モデルを追加できます。</li>
+          <li>OpenRouter・LM Studio・Ollama などは「Custom / OpenRouter」にベースURLとキーを入力します。</li>
+        </ol>
+        <p>キーは iPhone のキーチェーンにだけ保存され、開発者には届きません。利用料金は各社からあなたへ直接請求されます。</p>
+      </details>
+
+      <details>
+        <summary>クラウドへ送る前の「同意」画面について</summary>
+        <p>各提供元へ初めて送信するとき（接続テストやモデル一覧の取得を含む）、何が・どこへ送られるかを説明する画面が出ます。「同意して続ける」を選ぶまで何も送信されません。「設定 → プライバシー」で提供元ごとに確認・撤回できます。オンデバイスモデルは同意なしで使えます。</p>
+      </details>
+
+      <details>
+        <summary>会話の途中でモデルを切り替えるには？</summary>
+        <p>画面上部のモデル名をタップし、別のモデルを選ぶだけです。それまでの会話はそのまま新しいモデルに引き継がれ、各返信にはどのモデルが書いたかが表示されます。</p>
+      </details>
+
+      <h2>トラブルシューティング</h2>
+
+      <details>
+        <summary>「APIキーが無効です」と表示される</summary>
+        <p>キーの前後に余分な空白がないか、正しい会社のカードに貼り付けたかを確認してください。Kimi は「海外（.ai）」と「中国（.cn）」でキーが別物です。提供元の管理画面で残高（クレジット）が残っているかもご確認ください。</p>
+      </details>
+
+      <details>
+        <summary>「レート制限」「サーバーの問題」と表示される</summary>
+        <p>提供元側の混雑や利用上限によるものです。少し待ってから「再試行」をタップするか、別のモデルに切り替えてください。</p>
+      </details>
+
+      <details>
+        <summary>オンデバイスモデルのダウンロードが進まない・失敗する</summary>
+        <p>Wi-Fi に接続し、iPhone の空き容量（モデルの大きさ＋1 GB 程度）を確認してください。途中で止めた場合は、もう一度「ダウンロード」をタップすると再開します。</p>
+      </details>
+
+      <details>
+        <summary>オンデバイスAIが遅い・途中で止まる（メモリのコツ）</summary>
+        <ul>
+          <li>RAM 6 GB 以上の iPhone では「Gemma 4 E2B」「Qwen 3.5 2B」、それより前の機種では「Qwen 3 1.7B」がおすすめです。「Gemma 4 E4B」は RAM 8 GB 以上向けです。</li>
+          <li>ほかのアプリ（特にゲームやカメラ）を終了してから使うと安定します。</li>
+          <li>「オンデバイスモデル」画面のメモリ表示で、アプリが使える残りメモリを確認できます。使い終わったら「解放」を押してください。</li>
+          <li>長い会話はメモリを多く使います。新しいチャットを始めると軽くなります。</li>
+          <li>アプリをバックグラウンドにすると、安全のため生成は自動で止まります。</li>
+        </ul>
+      </details>
+
+      <details>
+        <summary>AIの回答が間違っている・不適切だった</summary>
+        <p>AIは不正確な情報を生成することがあります。回答の下の旗アイコン（または長押しメニューの「回答を報告 / 問題としてフラグ」）から、その回答を非表示にして削除したり、開発者に報告したりできます。</p>
+      </details>
+
+      <details>
+        <summary>データを完全に消したい</summary>
+        <p>会話はスレッド一覧から削除できます。APIキーは各カードの「キーを削除」、モデルは「オンデバイスモデル」画面から削除できます。アプリを削除すると、端末内のすべてのデータが消去されます。</p>
+      </details>
+    </section>
+
+    <!-- ===================== English ===================== -->
+    <section class="lang" id="en" lang="en">
+      <h2>English</h2>
+
+      <div class="callout">
+        <p><strong>Contact:</strong> please report bugs and send requests via <a href="https://github.com/stvisualrevolution-sys/ai-orchestra/issues">GitHub Issues</a>. Issues are public — never post API keys, personal information or chat content.</p>
+      </div>
+
+      <h2>Getting started</h2>
+
+      <details open>
+        <summary>Try it right away without any API key (offline AI)</summary>
+        <ol>
+          <li>Tap “…” at the top right → Settings → On-Device Models.</li>
+          <li>Tap Download on “Qwen 3 1.7B” (about 1.1 GB) or “Gemma 4 E2B”. Wi-Fi is recommended.</li>
+          <li>When it finishes, tap “Use in Chat”. No account and no API key needed — it even works in airplane mode.</li>
+        </ol>
+      </details>
+
+      <details>
+        <summary>Add an API key (ChatGPT, Claude, Gemini, DeepSeek, Kimi)</summary>
+        <ol>
+          <li>Create an API key on the provider's website (the “Get a key” link in the app opens it).</li>
+          <li>Open Settings → Cloud API Keys (BYOK), paste the key into that provider's card and tap Save.</li>
+          <li>Tap Test to check the connection. “Fetch Models from API” adds the latest models your account can use.</li>
+          <li>For OpenRouter, LM Studio, Ollama and similar services, enter a base URL and key under “Custom / OpenRouter”.</li>
+        </ol>
+        <p>Keys are stored only in your iPhone's Keychain and never reach the developer. Usage is billed to you directly by each provider.</p>
+      </details>
+
+      <details>
+        <summary>About the consent screen before cloud messages</summary>
+        <p>Before data is first sent to each cloud provider (including Test and Fetch Models), the app explains what is sent and to whom. Nothing is sent until you tap “Agree &amp; Continue”. Review or withdraw consent per provider anytime in Settings → Privacy. On-device models work without consent.</p>
+      </details>
+
+      <details>
+        <summary>How do I switch models mid-conversation?</summary>
+        <p>Tap the model name at the top and choose another model. The conversation so far carries over, and every reply shows which model wrote it.</p>
+      </details>
+
+      <h2>Troubleshooting</h2>
+
+      <details>
+        <summary>“Invalid API key”</summary>
+        <p>Check for extra spaces and that the key is in the right provider's card. Kimi keys for Global (.ai) and China (.cn) are different. Also confirm you have credit left in the provider's console.</p>
+      </details>
+
+      <details>
+        <summary>“Rate limited” or “server problem”</summary>
+        <p>The provider is busy or your account hit a limit. Wait a moment and tap Retry, or switch to another model.</p>
+      </details>
+
+      <details>
+        <summary>On-device model download is stuck or fails</summary>
+        <p>Connect to Wi-Fi and make sure you have enough free storage (model size plus about 1 GB). Tap Download again to resume.</p>
+      </details>
+
+      <details>
+        <summary>On-device AI is slow or stops (memory tips)</summary>
+        <ul>
+          <li>On iPhones with 6 GB RAM or more, use “Gemma 4 E2B” or “Qwen 3.5 2B”; on older iPhones, “Qwen 3 1.7B”. “Gemma 4 E4B” needs 8 GB RAM or more.</li>
+          <li>Close other heavy apps (games, camera) first.</li>
+          <li>The memory gauge on the On-Device Models screen shows how much memory the app can still use. Tap Unload when you are done.</li>
+          <li>Very long chats use more memory — start a new chat to lighten the load.</li>
+          <li>Generation stops automatically when the app goes to the background.</li>
+        </ul>
+      </details>
+
+      <details>
+        <summary>An AI response was wrong or inappropriate</summary>
+        <p>AI can produce inaccurate information. Use the flag icon under a reply (or “Report / Flag Response” in its long-press menu) to hide and delete it, or to send a report to the developer.</p>
+      </details>
+
+      <details>
+        <summary>How do I erase all my data?</summary>
+        <p>Delete chats from the conversation list, keys with “Clear Key” on each card, and models from the On-Device Models screen. Deleting the app erases everything on the device.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site">
+    <p><a href="./">ホーム / Home</a> · <a href="privacy.html">プライバシーポリシー / Privacy Policy</a> · <a href="https://github.com/stvisualrevolution-sys/ai-orchestra/issues">GitHub Issues</a></p>
+    <p>© 2026 AI Orchestra</p>
+  </footer>
+</body>
+</html>

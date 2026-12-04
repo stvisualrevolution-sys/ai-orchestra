@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — AI Orchestra</title>
+  <meta name="description" content="AI Orchestra -BYOK- のプライバシーポリシー。開発者はデータを一切収集しません。 / Privacy Policy for AI Orchestra -BYOK-. The developer collects no data.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="inner">
+      <a class="brand" href="./"><img src="icon.png" alt="">AI Orchestra -BYOK-</a>
+      <nav>
+        <a href="./">ホーム / Home</a>
+        <a href="privacy.html" aria-current="page">プライバシー / Privacy</a>
+        <a href="support.html">サポート / Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>プライバシーポリシー<br><span class="meta">Privacy Policy</span></h1>
+    <p class="meta">施行日 / Effective date: 2026年12月4日 (December 4, 2026) · 対象 / Applies to: AI Orchestra -BYOK- for iOS / iPadOS, version 1.0 and later</p>
+
+    <div class="lang-switch" style="justify-content:flex-start">
+      <a href="#ja">日本語</a>
+      <a href="#en">English</a>
+    </div>
+
+    <!-- ===================== 日本語 ===================== -->
+    <section class="lang" id="ja" lang="ja">
+      <h2>日本語</h2>
+
+      <div class="callout green">
+        <p><strong>要約：</strong>AI Orchestra の開発者は、あなたの個人情報・会話・APIキー・利用状況を<strong>一切収集しません</strong>。開発者が運営するサーバーは存在せず、広告・解析・トラッキングのしくみも入っていません。会話はあなたの端末に保存され、クラウドAIを使うときだけ、あなたの同意のもとで、あなたが選んだAI提供元へ直接送信されます。</p>
+      </div>
+
+      <h3>1. 開発者が収集する情報</h3>
+      <p>ありません。本アプリにはアカウント登録、ログイン、アクセス解析、クラッシュ収集、広告、トラッキング（端末をまたいだ追跡）の機能はありません。開発者はあなたの会話内容・APIキー・端末情報を受け取ることができず、第三者に販売・共有することもありません。</p>
+
+      <h3>2. 端末内に保存される情報</h3>
+      <ul>
+        <li><strong>APIキー：</strong>入力したAPIキーは iOS のキーチェーン（端末内の暗号化された保管庫）にだけ保存されます。iCloud キーチェーンとの同期は行いません。</li>
+        <li><strong>会話履歴：</strong>チャットの内容、添付した写真、どのモデルが回答したかなどの情報は、Apple の SwiftData を使って端末内にだけ保存されます。</li>
+        <li><strong>設定：</strong>既定のシステムプロンプト、温度、最後に使ったモデル、クラウド送信への同意状態などは端末内（UserDefaults）に保存されます。</li>
+        <li><strong>オンデバイスモデル：</strong>ダウンロードしたAIモデルのファイルは、端末内のアプリ専用領域に保存されます。</li>
+      </ul>
+      <p>これらはアプリを削除すると端末から消去されます。会話は画面上からいつでも個別に削除できます。</p>
+
+      <h3>3. クラウドAI提供元への送信（BYOK）</h3>
+      <p>クラウドAIモデルを選んでメッセージを送ると、次の情報が<strong>あなたのiPhoneから、あなたが選んで設定したAI提供元へHTTPSで直接</strong>送信されます。開発者のサーバーを経由することはありません。</p>
+      <ul>
+        <li>入力したメッセージ本文と、そのスレッド内のこれまでの会話履歴</li>
+        <li>システムプロンプトと生成設定（温度など）</li>
+        <li>添付した写真（画像に対応したモデルを使う場合）</li>
+        <li>認証のためのあなたのAPIキー</li>
+      </ul>
+      <p>送信先は、あなたがAPIキーを登録した提供元だけです：OpenAI、Anthropic、Google（Gemini）、DeepSeek、Moonshot AI（Kimi）、またはあなたが入力したカスタムエンドポイント（OpenRouter、LM Studio、Ollama など）。</p>
+      <p><strong>会話の途中で切り替える場合：</strong>オンデバイスモデルで会話していたスレッドをクラウドの提供元に切り替えると、<strong>オフラインで書いたものを含む、そのスレッドのそれまでのメッセージ</strong>が、文脈としてその提供元に送信されます。</p>
+      <p><strong>明示的な同意（提供元ごと）：</strong>アプリは、各提供元へ初めてデータを送る前に、何が・誰に送られるかを説明する画面を表示し、「同意して続ける」を選んだ場合にのみ送信します。ある提供元への同意は、他の提供元には適用されません。カスタムエンドポイントのサーバー（ホスト）や Kimi の接続地域（海外 .ai / 中国 .cn）を変えた場合は、改めて同意を確認します。Kimi は中国に拠点を置く Moonshot AI が運営しています。同意は「設定 → プライバシー」で提供元ごと、またはまとめて撤回できます。撤回すると、再び同意するまでその提供元への送信は止まります。</p>
+      <p>データは端末から提供元へ直接送られ、送信後は<strong>各提供元（第三者）のデータ保存期間とプライバシーポリシーが適用されます</strong>。開発者はそのデータを見ることも削除することもできません。保存期間や学習への利用については、各提供元のポリシーをご確認ください。</p>
+      <p>「接続テスト」「APIからモデル一覧を取得」を押したときも、同じ提供元へ、確認のための短いリクエスト（APIキーを含む）が直接送信されます。この場合も、その提供元への同意がまだなら先に確認します。</p>
+      <p>同じネットワーク内のサーバーに接続する場合に限り、HTTPS ではなく HTTP で通信することがあります。</p>
+
+      <h3>4. オンデバイスAI（Apple MLX）</h3>
+      <p>オンデバイスモデルでの会話は、iPhone の中だけで処理されます。会話の内容が端末の外へ送信されることは<strong>一切ありません</strong>。機内モードでも利用できます。</p>
+      <p>モデルをダウンロードするときだけ、モデルの配布元である Hugging Face（huggingface.co）からファイルを取得します。このとき Hugging Face には通常のインターネット通信と同様に IP アドレス等の技術情報が届きますが、あなたの会話や個人情報は送信されません。</p>
+
+      <h3>5. カメラ・写真へのアクセス</h3>
+      <p>写真をメッセージに添付するときだけ、あなたの許可を得てカメラまたは写真ライブラリを使います。選んだ写真は端末内の会話履歴に保存され、画像対応のクラウドモデルを使う場合のみ、上記3の流れで提供元へ送信されます。</p>
+
+      <h3>6. ローカルネットワーク</h3>
+      <p>Mac などで動かしている LM Studio や Ollama に接続する設定をした場合のみ、同じネットワーク内のそのサーバーと直接通信します。</p>
+
+      <h3>7. 子どものプライバシー</h3>
+      <p>本アプリは子どもを対象としたものではなく、年齢にかかわらず誰からも個人情報を収集しません。</p>
+
+      <h3>8. あなたが選べること</h3>
+      <ul>
+        <li>オンデバイスモデルだけを使えば、会話は端末の外に出ません。</li>
+        <li>「設定 → プライバシー」でクラウド送信への同意を、提供元ごと、またはまとめて撤回できます。</li>
+        <li>「設定 → クラウドAPIキー」でAPIキーをいつでも削除できます。</li>
+        <li>会話・モデルファイルはアプリ内で削除できます。アプリを削除するとすべて消去されます。</li>
+      </ul>
+
+      <h3>9. このポリシーの変更</h3>
+      <p>内容を変更する場合は、このページを更新し、上部の施行日を改めます。データの扱いが大きく変わる場合は、アプリ内で改めて同意を求めます。</p>
+
+      <h3>10. お問い合わせ</h3>
+      <p>プライバシーに関するご質問は、GitHub の Issues からお送りください：<br>
+      <a href="https://github.com/stvisualrevolution-sys/ai-orchestra/issues">https://github.com/stvisualrevolution-sys/ai-orchestra/issues</a><br>
+      （公開の場です。個人情報やAPIキーは書き込まないでください。）</p>
+    </section>
+
+    <!-- ===================== English ===================== -->
+    <section class="lang" id="en" lang="en">
+      <h2>English</h2>
+
+      <div class="callout green">
+        <p><strong>Summary:</strong> the developer of AI Orchestra collects <strong>no data at all</strong> — no personal information, chats, API keys or usage data. There is no developer server and no advertising, analytics or tracking. Your chats are stored on your device and are sent only to the AI provider you choose, directly, and only after you give explicit consent.</p>
+      </div>
+
+      <h3>1. Data collected by the developer</h3>
+      <p>None. The app has no account sign-up, login, analytics, crash reporting, advertising or cross-app tracking. The developer cannot receive your chats, API keys or device information and never sells or shares them with anyone.</p>
+
+      <h3>2. Data stored on your device</h3>
+      <ul>
+        <li><strong>API keys</strong> are stored only in the iOS Keychain on your device (not synced to iCloud Keychain).</li>
+        <li><strong>Chat history</strong> — messages, attached photos and which model wrote each reply — is stored only on your device using Apple SwiftData.</li>
+        <li><strong>Settings</strong> such as the default system prompt, temperature, last used model and your cloud sharing consent are stored on your device (UserDefaults).</li>
+        <li><strong>On-device models</strong> you download are stored in the app's private storage on your device.</li>
+      </ul>
+      <p>Deleting the app removes all of this data. You can also delete individual chats inside the app.</p>
+
+      <h3>3. Sending data to cloud AI providers (BYOK)</h3>
+      <p>When you send a message with a cloud model, the following is sent <strong>directly from your iPhone over HTTPS to the AI provider you selected and configured</strong>. It never passes through any server operated by the developer.</p>
+      <ul>
+        <li>Your message text and the earlier messages in that conversation</li>
+        <li>The system prompt and generation settings (such as temperature)</li>
+        <li>Attached photos (when you use a vision-capable model)</li>
+        <li>Your API key, for authentication</li>
+      </ul>
+      <p>Recipients are limited to the providers you added a key for: OpenAI, Anthropic, Google (Gemini), DeepSeek, Moonshot AI (Kimi), or a custom endpoint you enter (for example OpenRouter, LM Studio or Ollama).</p>
+      <p><strong>Switching mid-conversation:</strong> when you switch an existing thread from an on-device model to a cloud provider, <strong>the earlier messages in that thread, including ones written offline</strong>, are included as context in the request to that provider.</p>
+      <p><strong>Explicit consent, per provider:</strong> before data is first sent to each provider, the app shows a screen explaining what is sent and to whom, and sends nothing unless you tap “Agree &amp; Continue”. Agreeing to one provider does not cover another. Changing the host of a custom endpoint, or the Kimi region (international .ai / China .cn), asks again. Kimi is operated by Moonshot AI, a company based in China. You can withdraw consent per provider, or all at once, in Settings → Privacy; nothing more is sent to that provider until you agree again.</p>
+      <p>Data goes directly from your device to the provider, and once sent, <strong>each third-party provider's own data retention and privacy policy applies</strong>. The developer cannot access or delete it. Please check each provider's policy for retention and training practices.</p>
+      <p>“Test Connection” and “Fetch Models from API” also send a short request (including your API key) directly to the same provider, and ask for consent first if you have not given it for that provider.</p>
+      <p>Plain HTTP instead of HTTPS is possible only for a server on your local network.</p>
+
+      <h3>4. On-device AI (Apple MLX)</h3>
+      <p>Chats with on-device models are processed entirely on your iPhone. Their content is <strong>never</strong> sent off the device, and they work in airplane mode.</p>
+      <p>Only when you download a model, the app fetches the model files from Hugging Face (huggingface.co). As with any internet request, Hugging Face receives technical information such as your IP address, but no chat content or personal information.</p>
+
+      <h3>5. Camera and photos</h3>
+      <p>The app uses the camera or photo library only when you attach a photo, and only with your permission. Selected photos are stored in your on-device chat history and are sent to a provider only as described in section 3 when you use a vision-capable cloud model.</p>
+
+      <h3>6. Local network</h3>
+      <p>If you configure a server on your local network (such as LM Studio or Ollama on your Mac), the app communicates directly with that server.</p>
+
+      <h3>7. Children's privacy</h3>
+      <p>The app is not directed to children and does not collect personal information from anyone, of any age.</p>
+
+      <h3>8. Your choices</h3>
+      <ul>
+        <li>Use on-device models only, and nothing leaves your device.</li>
+        <li>Withdraw cloud sharing consent, per provider or all at once, in Settings → Privacy.</li>
+        <li>Delete API keys at any time in Settings → Cloud API Keys.</li>
+        <li>Delete chats and model files in the app, or delete the app to erase everything.</li>
+      </ul>
+
+      <h3>9. Changes to this policy</h3>
+      <p>If this policy changes, this page will be updated with a new effective date. If the way data is handled changes materially, the app will ask for your consent again.</p>
+
+      <h3>10. Contact</h3>
+      <p>For privacy questions, please open an issue on GitHub:<br>
+      <a href="https://github.com/stvisualrevolution-sys/ai-orchestra/issues">https://github.com/stvisualrevolution-sys/ai-orchestra/issues</a><br>
+      (Issues are public — please do not post personal information or API keys.)</p>
+    </section>
+  </main>
+
+  <footer class="site">
+    <p><a href="./">ホーム / Home</a> · <a href="support.html">サポート / Support</a></p>
+    <p>© 2026 AI Orchestra</p>
+  </footer>
+</body>
+</html>
